@@ -1,0 +1,27 @@
+# Security Policy
+
+## How to Report a Potential Vulnerability
+
+If you would like to report a public issue (for example, one with a released
+CVE number), please file it as a
+[GitHub issue](https://github.com/qualcomm/qualcomm-model-lens/issues/new).
+
+If you are dealing with a not-yet-released or urgent issue, please contact
+us via our
+[Product Security team](mailto:product-security@qualcomm.com) or see our
+[Report a Bug](https://www.qualcomm.com/company/product-security/report-a-bug)
+page. Please include the following details when reporting a vulnerability:
+
+- Description of the vulnerability
+- Steps to reproduce
+- Affected versions
+- Potential impact
+- Any relevant logs or screenshots
+
+## Coordinated Disclosure
+
+We follow a Coordinated Vulnerability Disclosure (CVD) process:
+
+- **Initial Response**: We will acknowledge your report within 48 hours.
+- **Investigation**: Our team will investigate the issue and provide updates.
+- **Resolution**: We will work with you to resolve the issue and prepare a fix.
