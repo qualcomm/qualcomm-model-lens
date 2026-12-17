@@ -6,14 +6,13 @@
 
 <p align="center">
   <a href="https://pypi.org/project/qualcomm-model-lens/"><img alt="PyPI" src="https://img.shields.io/pypi/v/qualcomm-model-lens"></a>
-  <a href="https://pypi.org/project/qualcomm-model-lens/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/qualcomm-model-lens"></a>
+  <a href="https://pypi.org/project/qualcomm-model-lens/"><img alt="Python" src="https://img.shields.io/badge/python-3.10%20%7C%203.12-blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey">
 </p>
 
 A desktop app for exploring AI models across frameworks. Open a model, navigate
 large graphs quickly, diff two versions of a model, and query the graph
-programmatically — then optionally overlay runtime metrics from Qualcomm AI
-Runtime.
+programmatically. Optionally overlay runtime metrics from Qualcomm AI Runtime.
 
 > **Previously known as `qairt-visualizer`.** The `qairt-visualizer` package
 > has been deprecated and replaced by `qualcomm-model-lens`.
@@ -22,7 +21,16 @@ Runtime.
 
 ## Quickstart
 
-Install from PyPI and open a model from the command line:
+### Installers
+
+Pre-built installers for Windows and macOS are available on
+[GitHub Releases](https://github.com/qualcomm/qualcomm-model-lens/releases).
+Linux users should install via PyPI (below).
+
+### PyPI
+
+Install from PyPI (Windows, macOS, Linux; Python 3.10 or 3.12) and open a
+model from the command line:
 
 ```bash
 pip install qualcomm-model-lens
@@ -44,11 +52,11 @@ model_lens.diff("reference.onnx", "comparison.onnx")
 ## Features
 
 - **Broad framework support.** Open models from ONNX, PyTorch (1.x and 2.x),
-  TensorFlow, TFLite, DLC, ExecuTorch, QNN JSON, and Safetensors — plus
+  TensorFlow, TFLite, DLC, ExecuTorch, QNN JSON, and Safetensors, plus
   compiled graph artifacts (HTP `htp_graph.json`, LPAI `.eaix`).
 - **Fast loading for large graphs.** Model Lens is tuned to load and navigate
   graphs with tens of thousands of nodes smoothly. Not every model benefits
-  equally — see the current changelog for known large-graph limits.
+  equally. See the current changelog for known large-graph limits.
 - **CLI and Python API.** The `lens` command drives the full app headlessly
   for scripted workflows; `model_lens.view()`, `diff()`, and
   `load_graph_query_rules()` give you the same surface inside notebooks and
@@ -64,23 +72,6 @@ model_lens.diff("reference.onnx", "comparison.onnx")
 - **Models:** DLC, ExecuTorch, ONNX, PyTorch (1.x and 2.x), QNN JSON,
   Safetensors, TensorFlow, TFLite
 - **Compiled graphs:** HTP (`htp_graph.json`), LPAI (`.eaix`)
-
-## Install
-
-### Python package
-
-Install the `lens` CLI and viewer from PyPI (Windows, macOS, Linux). Requires
-Python 3.10 or 3.12 — Python 3.11 is not supported.
-
-    pip install qualcomm-model-lens
-
-PyPI project page: [qualcomm-model-lens](https://pypi.org/project/qualcomm-model-lens/)
-
-### Application installers
-
-Installers for Windows and macOS are available on
-[GitHub Releases](https://github.com/qualcomm/qualcomm-model-lens/releases).
-Linux users should install via PyPI.
 
 ## Qualcomm AI Runtime integration
 
@@ -127,8 +118,7 @@ See [LICENSE.txt](LICENSE.txt) for the full license text.
 
 ## See also
 
-Other projects in the Qualcomm AI ecosystem:
+Other projects in the Qualcomm AI Runtime ecosystem:
 
-- [Qualcomm AI Hub](https://aihub.qualcomm.com/) — profile and deploy models on Qualcomm devices
-- [AI Hub Models](https://github.com/quic/ai-hub-models) — recipes for optimized models ready for Qualcomm hardware
-- [AI Hub Apps](https://github.com/quic/ai-hub-apps) — sample applications built on AI Hub models
+- [Qualcomm AI Runtime SDK (QAIRT SDK)](https://www.qualcomm.com/developer/software/qualcomm-ai-engine-direct-sdk): the SDK for converting, compiling, and deploying models to Qualcomm hardware
+- [QAIRT Dev (`qairt-dev`)](https://pypi.org/project/qairt-dev/): the Python interface for QAIRT SDK workflows
